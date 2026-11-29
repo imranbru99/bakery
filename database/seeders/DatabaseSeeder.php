@@ -249,5 +249,7 @@ Staff: counter and bakery updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
